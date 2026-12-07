@@ -1,0 +1,8 @@
+2026-12-01 08:10:00|ERROR|auth|Database timeout;Retry failed|120
+2026-12-01 08:15:00|INFO|catalog|Request processed|45
+2026-12-01 09:05:00|ERROR|payment|Connection refused|300
+2026-12-01 09:20:00|ERROR|auth|Database timeout;Retry failed|180
+2026-12-01 10:00:00|WARN|catalog|Slow response|250
+2026-12-01 10:30:00|ERROR|payment|Invalid token|90
+BAD LOG ROW
+2026-12-01 11:10:00|INFO|auth|Login successful|35
